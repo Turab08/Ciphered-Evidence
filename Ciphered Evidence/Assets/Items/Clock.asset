@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab08ee722af603348b37b4182cefe153, type: 3}
+  m_Name: Clock
+  m_EditorClassIdentifier: 
+  itemName: "Divar saat\u0131"
+  itemDescription: "Saat 20:03-d\u0259 dayan\u0131b. D\xFCn\u0259n gec\u0259 batareyas\u0131
+    qutar\u0131b.\r\nKims\u0259 evd\u0259n \xE7\u0131xanda saat 8-i 3 d\u0259qiq\u0259
+    ke\xE7irdi."
+  isRealEvidence: 1
