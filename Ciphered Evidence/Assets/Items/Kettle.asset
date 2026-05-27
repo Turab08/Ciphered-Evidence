@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab08ee722af603348b37b4182cefe153, type: 3}
+  m_Name: Kettle
+  m_EditorClassIdentifier: 
+  itemName: "\xC7aydan"
+  itemDescription: "\xC7aydan h\u0259l\u0259 istidir. \xDCz\u0259rind\u0259ki su
+    damlas\u0131 o q\u0259d\u0259r t\u0259z\u0259dir ki,\r\nbuxar hiss olunur. Kims\u0259
+    bu \xE7aydan\u0131 5 saat \u0259vv\u0259l i\u015Fl\u0259dib"
+  isRealEvidence: 1
