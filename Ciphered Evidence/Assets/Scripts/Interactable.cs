@@ -10,7 +10,7 @@ public class Interactable : MonoBehaviour
     {
         if (itemData != null)
         {
-            UIManager.Instance.ShowInfo(itemData.itemName, itemData.itemDescription);
+            UIManager.Instance.ShowInfo(itemData);
         }
     }
 }

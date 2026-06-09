@@ -41,7 +41,12 @@ public class PlayerInteractions : MonoBehaviour
 
             if (interactable != null)
             {
+
                 interactable.Interact();
+            }
+            else if (hit.collider.tag == "Door")
+            {
+                UIManager.Instance.ShowKeyPad();
             }
         }
     }
